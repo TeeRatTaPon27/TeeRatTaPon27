@@ -35,7 +35,7 @@ We are now preparing the first competition to run on the platform, so the site i
 
 **[Smart Home](https://github.com/TeeRatTaPon27/Embeded-System-Project)** · C++, PlatformIO, NETPIE<br>A team project: curtains that react to sensors, with a live dashboard.
 
-**MuAI** · Hackathon team project, Monad Blitz Bangkok 2025<br>A platform for using any AI model and paying per task in crypto. I was a junior member of a team of specialists: I helped with the frontend, then studied how the rest of the system worked on my own.
+**MuAI** · Hackathon team project, Monad Blitz Bangkok 2025<br>A platform for using any AI model and paying per task in crypto. I was a junior member of a team of specialists and helped with the frontend. Once I had enough skill, I went back and taught myself how to build a system like it. This is where I started to enjoy development and data work, and to study finance seriously.
 
 ## Tools I use
 
