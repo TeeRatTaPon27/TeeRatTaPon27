@@ -35,8 +35,6 @@ We are now preparing the first competition to run on the platform, so the site i
 
 **[Smart Home](https://github.com/TeeRatTaPon27/Embeded-System-Project)** · C++, PlatformIO, NETPIE<br>A team project: curtains that react to sensors, with a live dashboard.
 
-**MuAI** · Solidity, Web3, LLM APIs<br>A Monad Blitz Bangkok hackathon project for using any AI model and paying per task in crypto. I built the AI gateway and the frontend.
-
 ## Tools I use
 
 **Software**
@@ -53,7 +51,6 @@ We are now preparing the first competition to run on the platform, so the site i
 <img alt="Django" src="https://img.shields.io/badge/Django-2a2421?style=flat-square&logo=django&logoColor=44B78B">
 <img alt="Java" src="https://img.shields.io/badge/Java-2a2421?style=flat-square&logo=openjdk&logoColor=white">
 <img alt="C / C++" src="https://img.shields.io/badge/C%20/%20C%2B%2B-2a2421?style=flat-square&logo=cplusplus&logoColor=659AD2">
-<img alt="Solidity" src="https://img.shields.io/badge/Solidity-2a2421?style=flat-square&logo=solidity&logoColor=white">
 </p>
 
 **Data**
