@@ -1,44 +1,85 @@
-<h1 align="center">Hi 👋, I'm Teerattapon Ngampongpan</h1>
-<h3 align="center">A Computer Engineering Student from Thailand</h3>
-
-- 🔭 I’m currently studying in **Chulalongkorn University**
-
-- 📫 How to reach me **teerattapon080849@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="[https://linkedin.com/in/teerattapon(tee) ngampongpan](https://www.linkedin.com/in/teerattapon-tee-ngampongpan-373280298/)" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="teerattapon(tee) ngampongpan" height="30" width="40" /></a>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Teerattapon Ngampongpan. Software engineering, data and fintech." src="assets/banner-light.svg" width="100%">
+</picture>
 </p>
 
-<h3 align="left">Languages:</h3>
+Hi, I'm Tee. I study Computer Engineering and Digital Technology (CEDT) at Chulalongkorn University in Bangkok, now in my third year. I founded [SaHackIT](https://sahackit.com), and I have interned in finance twice: with credit data at the Bank of Thailand, and on the frontend at XSpring.
 
-![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+I'm looking for a 2027 internship in software engineering or data.
 
-<h3 align="left">Frameworks & Libraries:</h3>
+[LinkedIn](https://www.linkedin.com/in/teerattapon-tee-ngampongpan-373280298/) · [teerattapon080849@gmail.com](mailto:teerattapon080849@gmail.com)
 
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-4BAF50?logo=express&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwindcss&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=white)
-![Cypress](https://img.shields.io/badge/Cypress-17202C?logo=cypress&logoColor=white)
+## Building now: SaHackIT
 
-<h3 align="left">Tools & Platforms:</h3>
+A platform where students find competitions and the teammates their team is missing. I built the first live version in five days, from the database and row-level security to the interface, with Playwright tests and CI on every push.
 
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+We are now preparing the first competition to run on the platform, so the site is closed for improvements.
 
+`Next.js` `TypeScript` `Supabase` `PostgreSQL` `Playwright` `GitHub Actions`
+
+## Experience
+
+**Bank of Thailand** · IT Risk Modeling Intern · 2026<br>Found anomalies in large-scale credit data with Python, SQL and Impala, and wrote them up as reports.
+
+**XSpring** · Frontend Engineer Intern · 2025<br>Worked on the HR Web Portal in React and Next.js with the company's software team.
+
+**CEDT Talent Journey** · Back-end Developer · 2025<br>Built APIs and improved performance behind [talent.cedt.community](https://talent.cedt.community), where CEDT students book activities.
+
+## Projects
+
+**[Traffy Fondue analysis](https://github.com/TeeRatTaPon27/DSDE-Project)** · Python, DBSCAN, Streamlit<br>Three and a half years of Bangkok city complaints, with clustering, regression and maps.
+
+**[Playwright testing](https://github.com/TeeRatTaPon27/Software-Testing-Playwright)** · TypeScript, Playwright<br>End-to-end tests for a registration form, covering validation, edge cases and security.
+
+**[Smart Home](https://github.com/TeeRatTaPon27/Embeded-System-Project)** · C++, PlatformIO, NETPIE<br>A team project: curtains that react to sensors, with a live dashboard.
+
+**MuAI** · Solidity, Web3, LLM APIs<br>A Monad Blitz Bangkok hackathon project for using any AI model and paying per task in crypto. I built the AI gateway and the frontend.
+
+## Tools I use
+
+**Software**
+
+<p>
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-2a2421?style=flat-square&logo=typescript&logoColor=3178C6">
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-2a2421?style=flat-square&logo=javascript&logoColor=F7DF1E">
+<img alt="React" src="https://img.shields.io/badge/React-2a2421?style=flat-square&logo=react&logoColor=61DAFB">
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-2a2421?style=flat-square&logo=nextdotjs&logoColor=white">
+<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-2a2421?style=flat-square&logo=tailwindcss&logoColor=38BDF8">
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-2a2421?style=flat-square&logo=nodedotjs&logoColor=5FA04E">
+<img alt="Express" src="https://img.shields.io/badge/Express-2a2421?style=flat-square&logo=express&logoColor=white">
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-2a2421?style=flat-square&logo=fastapi&logoColor=009688">
+<img alt="Django" src="https://img.shields.io/badge/Django-2a2421?style=flat-square&logo=django&logoColor=44B78B">
+<img alt="Java" src="https://img.shields.io/badge/Java-2a2421?style=flat-square&logo=openjdk&logoColor=white">
+<img alt="C / C++" src="https://img.shields.io/badge/C%20/%20C%2B%2B-2a2421?style=flat-square&logo=cplusplus&logoColor=659AD2">
+<img alt="Solidity" src="https://img.shields.io/badge/Solidity-2a2421?style=flat-square&logo=solidity&logoColor=white">
+</p>
+
+**Data**
+
+<p>
+<img alt="Python" src="https://img.shields.io/badge/Python-2a2421?style=flat-square&logo=python&logoColor=FFD43B">
+<img alt="SQL" src="https://img.shields.io/badge/SQL-2a2421?style=flat-square">
+<img alt="Pandas" src="https://img.shields.io/badge/Pandas-2a2421?style=flat-square&logo=pandas&logoColor=E70488">
+<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-2a2421?style=flat-square&logo=scikitlearn&logoColor=F7931E">
+<img alt="Impala" src="https://img.shields.io/badge/Impala-2a2421?style=flat-square">
+<img alt="Parquet" src="https://img.shields.io/badge/Parquet-2a2421?style=flat-square&logo=apacheparquet&logoColor=50ABF1">
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-2a2421?style=flat-square&logo=postgresql&logoColor=699ECA">
+<img alt="Supabase" src="https://img.shields.io/badge/Supabase-2a2421?style=flat-square&logo=supabase&logoColor=3FCF8E">
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-2a2421?style=flat-square&logo=mysql&logoColor=white">
+<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-2a2421?style=flat-square&logo=mongodb&logoColor=47A248">
+</p>
+
+**Testing and tools**
+
+<p>
+<img alt="Playwright" src="https://img.shields.io/badge/Playwright-2a2421?style=flat-square">
+<img alt="Jest" src="https://img.shields.io/badge/Jest-2a2421?style=flat-square&logo=jest&logoColor=E5604D">
+<img alt="Postman" src="https://img.shields.io/badge/Postman-2a2421?style=flat-square&logo=postman&logoColor=FF6C37">
+<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2a2421?style=flat-square&logo=githubactions&logoColor=2088FF">
+<img alt="Vercel" src="https://img.shields.io/badge/Vercel-2a2421?style=flat-square&logo=vercel&logoColor=white">
+<img alt="Git" src="https://img.shields.io/badge/Git-2a2421?style=flat-square&logo=git&logoColor=F05032">
+<img alt="Linux" src="https://img.shields.io/badge/Linux-2a2421?style=flat-square&logo=linux&logoColor=FCC624">
+<img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-2a2421?style=flat-square&logo=claude&logoColor=D97757">
+</p>
